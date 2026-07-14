@@ -1,0 +1,22 @@
+{
+  "short_name": "LogisticsPro",
+  "name": "Logistics Pro WMS",
+  "description": "Painel de Inteligência de Controle Logístico e WMS.",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icone-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#f0f4f8",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait"
+}
